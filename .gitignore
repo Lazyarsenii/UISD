@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output (will add dist separately)
+# dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Models (too large)
+models/
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+
+# Archive
+*.zip
